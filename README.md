@@ -1,0 +1,2 @@
+# proj_4ef-nigerian-electricity-token-credit-scoring---decision-engine
+A credit scoring and automated decision engine system designed to evaluate creditworthiness and approve/deny electricity token purchase requests for Nigerian consumers. The system assesses customer payment history, consumption patterns, and risk factors to make real-time lending decisions for prepaid electricity purchases, enabling utilities and fi
