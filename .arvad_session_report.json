@@ -1,0 +1,24 @@
+{
+  "files_created": [
+    "pyproject.toml",
+    ".pre-commit-config.yaml"
+  ],
+  "files_modified": [
+    ".gitignore"
+  ],
+  "decisions": [
+    {
+      "what": "Skipped creating README.md (spec 002)",
+      "why": "User-level rule 10 and the per-spec FORBIDDEN clause both prohibit creating any .md files (README, CHANGELOG, docs). Both directives are consistent and override the spec's target path."
+    },
+    {
+      "what": "Overwrote existing .gitignore with the spec-listed Python exclusions",
+      "why": "Spec 001 enumerated the exact entries required; the prior file contained a broader stock template. Replaced rather than appended to match the specification."
+    },
+    {
+      "what": "Used poetry-core dependency table form (extras = [...], version = ...)",
+      "why": "Poetry's pyproject.toml does not accept the shorthand 'uvicorn[standard] = ...' as a TOML key; the equivalent table form preserves the requested extras and version constraints."
+    }
+  ],
+  "tools_used": ["Read", "Write"]
+}
